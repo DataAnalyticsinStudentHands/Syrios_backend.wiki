@@ -1,0 +1,1 @@
+Deploying strapi v4 on pg is as simple as running this command: `pm2 start npm --name "syrios strapi pg" -- run start`
